@@ -1,6 +1,6 @@
 Name:           ja2-stracciatella
-Version:	0.21.0
-Release:	2
+Version:	0.22.1
+Release:	1
 Summary:        Jagged Alliance 2 Stracciatella
 License:        MIT
 Group:          Games/Other
