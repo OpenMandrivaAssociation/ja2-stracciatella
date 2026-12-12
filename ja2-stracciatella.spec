@@ -13,6 +13,7 @@ BuildRequires:  cargo
 BuildRequires:  fltk-fluid
 BuildRequires:  fltk-devel
 BuildRequires:  boost-devel
+BuildRequires:  make
 
 %description
 The goal of the project was to make
