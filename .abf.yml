@@ -1,2 +1,8 @@
 sources:
   v0.22.1.tar.gz: 6d3dcdd26d5d07244f4e79dd7b01ed7e91cb5f4c
+  magic_enum-0.8.2.zip: e069aa5d954fccc56a1f3609c4f50bc20752b591
+  lua-5.3.6.tar.gz: f27d20d6c81292149bc4308525a9d6733c224fa5
+  sol2-3.5.0.zip: a5d79b91ce853aff241f3d35a3369808cccbd009
+  string_theory-3.9.tar.gz: e1851b48b7d46644ff9a238b404b3f911c926f5c
+  miniaudio-0.11.9.zip: c18ef61be153a1e0e4b7c71cfb935fb111c12865
+  ja2-stracciatella-0.22.1-cargo-vendor.tar.xz: a5d8ab719659315e3429049e62ce742bf8e0041b
